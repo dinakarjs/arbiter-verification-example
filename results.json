@@ -1,0 +1,1418 @@
+{
+  "results": [
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "priority",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "priority",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": false,
+            "requests": 1,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "backpressure"
+      ],
+      "n": 1,
+      "passed": false,
+      "property": "safety",
+      "states_discovered": 1,
+      "transitions_checked": 2,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "priority",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "priority",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "fixed_priority"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "priority",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "fixed_priority"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 1,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 1,
+      "transitions_checked": 8,
+      "variant": "fixed_priority"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 2,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 2,
+      "transitions_checked": 32,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 2,
+      "passed": true,
+      "property": "priority",
+      "states_discovered": 2,
+      "transitions_checked": 32,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 2,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 4,
+      "transitions_checked": 64,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 3,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "grant_exclusivity"
+      ],
+      "n": 2,
+      "passed": false,
+      "property": "safety",
+      "states_discovered": 2,
+      "transitions_checked": 8,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 3,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "cyclic_priority"
+      ],
+      "n": 2,
+      "passed": false,
+      "property": "priority",
+      "states_discovered": 2,
+      "transitions_checked": 8,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 2,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 2,
+      "transitions_checked": 32,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": false,
+            "requests": 1,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "backpressure"
+      ],
+      "n": 2,
+      "passed": false,
+      "property": "safety",
+      "states_discovered": 1,
+      "transitions_checked": 2,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 2,
+      "passed": true,
+      "property": "priority",
+      "states_discovered": 2,
+      "transitions_checked": 32,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 2,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 4,
+      "transitions_checked": 64,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 2,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 1,
+      "transitions_checked": 16,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 1,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "pointer_update"
+      ],
+      "n": 2,
+      "passed": false,
+      "property": "priority",
+      "states_discovered": 1,
+      "transitions_checked": 6,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            1
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            2
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "errors": [
+        "bounded_service_requester_1"
+      ],
+      "n": 2,
+      "passed": false,
+      "property": "bounded_service",
+      "states_discovered": 2,
+      "transitions_checked": 24,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 2,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 2,
+      "transitions_checked": 32,
+      "variant": "fixed_priority"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 1,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0
+          ],
+          "pointer": 1,
+          "waits": [
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "cyclic_priority",
+        "pointer_update"
+      ],
+      "n": 2,
+      "passed": false,
+      "property": "priority",
+      "states_discovered": 2,
+      "transitions_checked": 24,
+      "variant": "fixed_priority"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            1
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            2
+          ],
+          "pointer": 1,
+          "waits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "errors": [
+        "bounded_service_requester_1"
+      ],
+      "n": 2,
+      "passed": false,
+      "property": "bounded_service",
+      "states_discovered": 3,
+      "transitions_checked": 40,
+      "variant": "fixed_priority"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 3,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 3,
+      "transitions_checked": 96,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 3,
+      "passed": true,
+      "property": "priority",
+      "states_discovered": 3,
+      "transitions_checked": 96,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 3,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 18,
+      "transitions_checked": 576,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 3,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "grant_exclusivity"
+      ],
+      "n": 3,
+      "passed": false,
+      "property": "safety",
+      "states_discovered": 3,
+      "transitions_checked": 12,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 3,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "cyclic_priority"
+      ],
+      "n": 3,
+      "passed": false,
+      "property": "priority",
+      "states_discovered": 3,
+      "transitions_checked": 12,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 3,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 3,
+      "transitions_checked": 96,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": false,
+            "requests": 1,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "backpressure"
+      ],
+      "n": 3,
+      "passed": false,
+      "property": "safety",
+      "states_discovered": 1,
+      "transitions_checked": 2,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 3,
+      "passed": true,
+      "property": "priority",
+      "states_discovered": 3,
+      "transitions_checked": 96,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 3,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 18,
+      "transitions_checked": 576,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 3,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 1,
+      "transitions_checked": 32,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 1,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "pointer_update"
+      ],
+      "n": 3,
+      "passed": false,
+      "property": "priority",
+      "states_discovered": 1,
+      "transitions_checked": 10,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            1,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            2,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            3,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "bounded_service_requester_1"
+      ],
+      "n": 3,
+      "passed": false,
+      "property": "bounded_service",
+      "states_discovered": 9,
+      "transitions_checked": 140,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 3,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 3,
+      "transitions_checked": 96,
+      "variant": "fixed_priority"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 1,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0,
+            0
+          ],
+          "pointer": 1,
+          "waits": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "cyclic_priority",
+        "pointer_update"
+      ],
+      "n": 3,
+      "passed": false,
+      "property": "priority",
+      "states_discovered": 3,
+      "transitions_checked": 44,
+      "variant": "fixed_priority"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            1,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            2,
+            0
+          ],
+          "pointer": 1,
+          "waits": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            3,
+            0
+          ],
+          "pointer": 1,
+          "waits": [
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "bounded_service_requester_1"
+      ],
+      "n": 3,
+      "passed": false,
+      "property": "bounded_service",
+      "states_discovered": 13,
+      "transitions_checked": 236,
+      "variant": "fixed_priority"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 4,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 4,
+      "transitions_checked": 256,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 4,
+      "passed": true,
+      "property": "priority",
+      "states_discovered": 4,
+      "transitions_checked": 256,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 4,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 96,
+      "transitions_checked": 6144,
+      "variant": "reference"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 3,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "grant_exclusivity"
+      ],
+      "n": 4,
+      "passed": false,
+      "property": "safety",
+      "states_discovered": 3,
+      "transitions_checked": 20,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 3,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "cyclic_priority"
+      ],
+      "n": 4,
+      "passed": false,
+      "property": "priority",
+      "states_discovered": 3,
+      "transitions_checked": 20,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 4,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 4,
+      "transitions_checked": 256,
+      "variant": "multi_grant"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": false,
+            "requests": 1,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "backpressure"
+      ],
+      "n": 4,
+      "passed": false,
+      "property": "safety",
+      "states_discovered": 1,
+      "transitions_checked": 2,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 4,
+      "passed": true,
+      "property": "priority",
+      "states_discovered": 4,
+      "transitions_checked": 256,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 4,
+      "passed": true,
+      "property": "bounded_service",
+      "states_discovered": 96,
+      "transitions_checked": 6144,
+      "variant": "ignore_backpressure"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 4,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 1,
+      "transitions_checked": 64,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 1,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "pointer_update"
+      ],
+      "n": 4,
+      "passed": false,
+      "property": "priority",
+      "states_discovered": 1,
+      "transitions_checked": 18,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            2,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 0,
+          "next_waits": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            3,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "bounded_service_requester_1"
+      ],
+      "n": 4,
+      "passed": false,
+      "property": "bounded_service",
+      "states_discovered": 64,
+      "transitions_checked": 1748,
+      "variant": "frozen_pointer"
+    },
+    {
+      "counterexample": [],
+      "errors": [],
+      "n": 4,
+      "passed": true,
+      "property": "safety",
+      "states_discovered": 4,
+      "transitions_checked": 256,
+      "variant": "fixed_priority"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 1,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pointer": 1,
+          "waits": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "cyclic_priority",
+        "pointer_update"
+      ],
+      "n": 4,
+      "passed": false,
+      "property": "priority",
+      "states_discovered": 4,
+      "transitions_checked": 84,
+      "variant": "fixed_priority"
+    },
+    {
+      "counterexample": [
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "pointer": 0,
+          "waits": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            2,
+            0,
+            0
+          ],
+          "pointer": 1,
+          "waits": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "pointer": 1,
+          "waits": [
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "grant": 1,
+          "input": {
+            "ready": true,
+            "requests": 3,
+            "reset": false
+          },
+          "next_pointer": 1,
+          "next_waits": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "pointer": 1,
+          "waits": [
+            0,
+            3,
+            0,
+            0
+          ]
+        }
+      ],
+      "errors": [
+        "bounded_service_requester_1"
+      ],
+      "n": 4,
+      "passed": false,
+      "property": "bounded_service",
+      "states_discovered": 85,
+      "transitions_checked": 2580,
+      "variant": "fixed_priority"
+    }
+  ],
+  "schema": 1
+}
